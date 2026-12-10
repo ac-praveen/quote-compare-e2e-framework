@@ -1,0 +1,7 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","770","authenticated user compares tariffs, books plan, and triggers backend webhook","chromium","2026-12-10","passed","2026-12-10","End-to-End Quote Comparison & Booking","e2e/checkout-webhook.spec.ts","",""
+"","282","displays fallback banner and serves cached tariffs when provider rate feed returns 503","chromium","2026-12-10","passed","2026-12-10","Upstream Provider Resilience","e2e/network-resilience.spec.ts","",""
+"","18600","displays fallback banner and serves cached tariffs when provider rate feed returns 503","webkit","2026-12-10","passed","2026-12-10","Upstream Provider Resilience","e2e/network-resilience.spec.ts","",""
+"","1268","quote calculator and results view have zero critical or serious violations","chromium","2026-12-10","passed","2026-12-10","Accessibility Compliance (WCAG 2.1 AA)","accessibility/a11y-audit.spec.ts","",""
+"","2358","quote calculator and results view have zero critical or serious violations","webkit","2026-12-10","passed","2026-12-10","Accessibility Compliance (WCAG 2.1 AA)","accessibility/a11y-audit.spec.ts","",""
+"","1939","authenticated user compares tariffs, books plan, and triggers backend webhook","webkit","2026-12-10","passed","2026-12-10","End-to-End Quote Comparison & Booking","e2e/checkout-webhook.spec.ts","",""
