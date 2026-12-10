@@ -1,0 +1,8 @@
+node_modules/
+dist/
+plywright-report/
+test-results/
+allure-results/
+allure-report/
+.DS_Store
+__pycache__/
