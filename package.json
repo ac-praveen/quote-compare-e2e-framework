@@ -1,0 +1,22 @@
+{
+  "name": "quote-compare-e2e-framework",
+  "version": "1.0.0",
+  "description": "Enterprise Playwright + TypeScript test automation framework featuring hybrid API/UI execution, network chaos mocking, WCAG audits, and CI/CD Allure reporting.",
+  "main": "index.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^26.6.12",
+    "allure-playwright": "^3.16.0",
+    "typescript": "^7.0.2"
+  }
+}
